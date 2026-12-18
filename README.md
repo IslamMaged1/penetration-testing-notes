@@ -14,6 +14,8 @@ The goal is to keep useful, original notes that I can revisit, improve, and buil
 
 ## How I document things
 
+Use the [module notes template](templates/module-notes-template.md) as a starting point for documenting a topic or practical exercise.
+
 Where useful, notes will include:
 
 - The objective or concept being studied.
